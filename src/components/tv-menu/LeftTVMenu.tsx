@@ -53,7 +53,7 @@ function CustomizationPanel() {
           <br />
           Jelly (Mango Star · Lychee Star)
           <br />
-          Agar Boba (Crystal · Brown Sugar) · Grapefruit Pulp · Diced Mango
+          Agar Boba (Crystal) · Grapefruit Pulp · Diced Mango
         </p>
       </div>
       <div className={styles.preferences}>
