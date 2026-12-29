@@ -92,6 +92,8 @@ interface ProcessedOptionGroupsData {
  */
 
 const EXCLUDED_MENU_ITEM_GUIDS = new Set([
+  // 65 Rose Hibiscus Lemonade — removed from the menu on 2026-12-29.
+  '04963db2-a9f9-4908-8fcd-5f28fdd2b0b8',
   // H1 Strawberry Shaved Ice 🍧 — removed from Tea-Rek'z menu on 2026-07-31.
   'd51a98da-68d7-4b30-8f74-516e5e3d874e',
   // 92 Jasmine Hot Chocolate 🍫☕🌙 — removed from Tea-Rek'z menu on 2026-07-31.

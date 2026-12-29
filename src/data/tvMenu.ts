@@ -102,7 +102,6 @@ export const lemonades: TVMenuSectionData = {
     { code: '62', name: 'Strawberry Lemonade', price: '$7' },
     { code: '63', name: 'Mango Lemonade', price: '$7' },
     { code: '64', name: 'Passionfruit Lemonade', price: '$7' },
-    { code: '65', name: 'Rose Hibiscus Lemonade', price: '$7' },
     { code: '66', name: 'Ginger Lemonade', price: '$7' },
   ],
 };
